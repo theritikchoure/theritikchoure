@@ -10,7 +10,7 @@
 
 📚 Continuously learning advanced concepts like system design, caching strategies, database optimization, and cloud-native patterns.
 
-📫 Let's connect! Email: softwareeng.ritik@gmail.com
+📫 Let's connect! Email: sweritikchourasiya@gmail.com
 
 <Br>
   
